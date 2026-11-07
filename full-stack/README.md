@@ -5,7 +5,9 @@ Weekly takeaways from mentor sessions.
 ## React
 - [useEffect, dependency arrays, stale closures](./react-useeffect.md)
 - [Controlled vs uncontrolled components](./react-controlled-vs-uncontrolled.md)
-- [State management and derived state](./react-state-management.md)
+- [State ownership, location, and lifetimes](./react-state-management.md)
+- [Derived state and synchronization](./react-derived-state.md)
+- [Component identity, transitions, and async races](./react-state-transitions.md)
 
 ## Backend & APIs
 - [API design: idempotency, validation, error responses](./api-design.md)
