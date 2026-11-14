@@ -35,3 +35,4 @@ Weekly takeaways from mentor sessions.
 ## Collaboration & AI
 - [PR reviews, commit hygiene, splitting work](./collaboration.md)
 - [Verifying generated code, avoiding blind trust](./ai-coding.md)
+- [RAG, hosted vs local models, production boundaries](./ai-rag.md)
