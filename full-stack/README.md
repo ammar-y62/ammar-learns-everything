@@ -21,13 +21,15 @@ Weekly takeaways from mentor sessions.
 - [Caching, TTLs, cache invalidation](./caching.md)
 - [Event loop, queues, background jobs, retries](./event-loop-queues.md)
 - [Timeouts, exponential backoff, partial failures](./reliability.md)
-- [Threading](./threading.md)
+- [Threading and concurrency](./threading.md)
 
 ## Testing, Debugging & Quality
 - [Unit vs integration tests, mocking, edge cases](./testing.md)
 - [Root cause analysis, logs, stack traces](./debugging.md)
 - [Different types of throwing](./throwing.md)
 - [Refactoring safely, naming, abstractions](./code-quality.md)
+- [OOP: who owns state and invariants](./oop.md)
+- [Clean code: boundaries, side effects, change](./clean-code.md)
 
 ## Security
 - [Auth vs authorization, input validation, secrets](./security.md)
